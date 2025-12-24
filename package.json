@@ -1,0 +1,20 @@
+{
+  "name": "homework-29",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "testing",
+    "learning",
+    "jest"
+  ],
+  "license": "MIT",
+  "author": "Oleksandr Pashevych",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
